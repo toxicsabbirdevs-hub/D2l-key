@@ -1,0 +1,29 @@
+{
+  "description": "Manage QX- ultimate extension access keys here. Set enabled: true/false and expiresAt as an ISO-8601 date-time string (e.g. '2026-12-31T23:59:59Z' or '2026-12-31T23:59:59+06:00'), or null for lifetime access.",
+  "keys": [
+    {
+      "key": "QX-MASTER-2026",
+      "label": "Master Lifetime Key",
+      "enabled": true,
+      "expiresAt": null,
+      "createdAt": "2026-11-30T00:00:00Z",
+      "note": "Owner lifetime access key"
+    },
+    {
+      "key": "QX-30D-TRIAL",
+      "label": "30-Day Access Key",
+      "enabled": true,
+      "expiresAt": "2026-12-30T23:59:59Z",
+      "createdAt": "2026-11-30T00:00:00Z",
+      "note": "Automatically stops working after 2026-12-30 23:59:59 UTC"
+    },
+    {
+      "key": "sabbir",
+      "label": "Expired Sample Key",
+      "enabled": true,
+      "expiresAt": "2026-12-04T10:00:00Z",
+      "createdAt": "2025-12-01T00:00:00Z",
+      "note": "Example expired key — blocked automatically by server"
+    }
+  ]
+}
